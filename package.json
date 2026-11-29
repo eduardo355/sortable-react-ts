@@ -1,6 +1,6 @@
 {
   "name": "sortable-react-ts",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Minimal, idiomatic drag-and-drop sortable list library for React and TypeScript.",
   "type": "module",
   "main": "./dist/index.js",
@@ -21,7 +21,8 @@
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc --noEmit",
     "example": "vite examples --host 127.0.0.1",
-    "test": "npm run build && node --test tests/*.test.mjs"
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "prepublishOnly": "npm run typecheck && npm test"
   },
   "keywords": [
     "react",
