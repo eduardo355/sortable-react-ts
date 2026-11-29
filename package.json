@@ -1,0 +1,46 @@
+{
+  "name": "sortable-react-ts",
+  "version": "1.0.0",
+  "description": "Minimal, idiomatic drag-and-drop sortable list library for React and TypeScript.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "example": "vite examples --host 127.0.0.1",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "react",
+    "typescript",
+    "sortable",
+    "drag-and-drop",
+    "list"
+  ],
+  "author": "",
+  "license": "ISC",
+  "peerDependencies": {
+    "react": ">=19.0.0",
+    "react-dom": ">=19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.3.6"
+  }
+}
