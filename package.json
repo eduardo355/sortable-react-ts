@@ -1,6 +1,6 @@
 {
   "name": "sortable-react-ts",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Minimal, idiomatic drag-and-drop sortable list library for React and TypeScript.",
   "type": "module",
   "main": "./dist/index.js",
